@@ -1,21 +1,20 @@
 class Solution {
 public:
+    bool check(char c1, char c2){
+        int diff=abs(c1-c2);
+        return (diff==1 || diff==25);
+    }
     string resultingString(string s) {
-        stack<int> st;
-        for(char c:s){
-            if(st.empty() || (abs(st.top()-c)!=1 && abs(st.top()-c)!=25)){
-                st.push(c);
+        int curr=0,n=s.size();
+        for(int i=0;i<n;i++){
+            if(curr>0 && check(s[curr-1],s[i])){
+                curr--;
             }
             else{
-                st.pop();
+                s[curr]=s[i];
+                curr++;
             }
         }
-        string ans;
-        while(!st.empty()){
-            ans.push_back(st.top());
-            st.pop();
-        }
-        reverse(ans.begin(),ans.end());
-        return ans;
+        return s.substr(0,curr);
     }
 };
