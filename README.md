@@ -480,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0009-palindrome-number](https://github.com/nirmit01/LeetCode-Journey/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/nirmit01/LeetCode-Journey/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/nirmit01/LeetCode-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0319-bulb-switcher](https://github.com/nirmit01/LeetCode-Journey/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/nirmit01/LeetCode-Journey/tree/master/0368-largest-divisible-subset) |
 | [0371-sum-of-two-integers](https://github.com/nirmit01/LeetCode-Journey/tree/master/0371-sum-of-two-integers) |
 | [0412-fizz-buzz](https://github.com/nirmit01/LeetCode-Journey/tree/master/0412-fizz-buzz) |
@@ -1285,6 +1286,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/nirmit01/LeetCode-Journey/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/nirmit01/LeetCode-Journey/tree/master/1025-divisor-game) |
 ## Impartial Game
 |  |
