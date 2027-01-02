@@ -1,22 +1,19 @@
 class Solution {
 public:
     int secondHighest(string s) {
-        vector<int> vec(10);
+        int x1=-1,x2=-1;
         for(char c:s){
-            int k=c-'0';
-            if(k>=0 && k<=9){
-                vec[k]=1;
+            if(isdigit(c)){
+                int num=c-'0';
+                if(num>x1){
+                    x2=x1;
+                    x1=num;
+                }
+                else if(num<x1 && num>x2){
+                    x2=num;
+                }
             }
         }
-        int k=1;
-        for(int i=9;i>=0;i--){
-            if(vec[i]){
-                if(k==1)
-                    k--;
-                else
-                    return i;
-            }
-        }
-        return -1;
+        return x2;
     }
 };
